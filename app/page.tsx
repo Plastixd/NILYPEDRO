@@ -58,7 +58,7 @@ const PaginaCasamiento = () => {
 
             <div className="text-center flex flex-col items-center">
               <h3 className="text-lg font-bold mb-2">Salón</h3>
-              <p className="text-[#7A7A7A] text-sm leading-relaxed mb-4">Dirección del Salón<br />Córdoba</p>
+              <p className="text-[#7A7A7A] text-sm leading-relaxed mb-4">Av. 11 de septiembre 5450<br />Córdoba</p>
               
               <div className="w-full h-48 rounded-2xl overflow-hidden shadow-sm border border-[#E8E4D9] mb-4">
                 <iframe 
