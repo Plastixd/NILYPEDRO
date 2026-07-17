@@ -18,7 +18,7 @@ const PaginaCasamiento = () => {
 
         {/* Tarjeta 1: Introducción */}
         <section className="bg-white min-h-3.5 p-10  md:p-16 rounded-[2rem] shadow-sm border border-[#E8E4D9] text-center">
-          <h1 className="text-5xl md:text-6xl font-serif text-[#1A1A1A] mb-6">Pedro & Nil</h1>
+          <h1 className="text-5xl md:text-6xl font-serif text-[#1A1A1A] mb-6">Nil & Pedro</h1>
           <div className="w-16 h-[1px] bg-[#C5B358] mx-auto mb-8"></div>
           <p className="text-xl md:text-xl text-[#5C5C5C] leading-relaxed max-w-md mx-auto italic">
             Queremos celebrar nuestra historia junto a las personas que más queremos.
@@ -38,7 +38,6 @@ const PaginaCasamiento = () => {
 
           <div className="grid md:grid-cols-2 gap-12">
             
-            {/* Columna Iglesia */}
             <div className="text-center flex flex-col items-center">
               <h3 className="text-lg font-bold mb-2">Iglesia</h3>
               <p className="text-[#7A7A7A] text-sm leading-relaxed mb-4">Capilla Santa Cecilia<br />Córdoba</p>
@@ -57,7 +56,6 @@ const PaginaCasamiento = () => {
 
             <div className="md:hidden w-full h-px bg-gradient-to-r from-transparent via-[#E8E4D9] to-transparent my-4"></div>
 
-            {/* Columna Salón */}
             <div className="text-center flex flex-col items-center">
               <h3 className="text-lg font-bold mb-2">Salón</h3>
               <p className="text-[#7A7A7A] text-sm leading-relaxed mb-4">Dirección del Salón<br />Córdoba</p>
@@ -100,17 +98,17 @@ const PaginaCasamiento = () => {
           </a>
         </section>
 
+        {/* Tarjeta 4: Transferencia */}
         <section className="bg-white p-10 md:p-12 rounded-[2rem] border border-[#E8E4D9] shadow-sm mt-8">
             <h3 className="text-sm tracking-[0.2em] uppercase text-[#C5B358] mb-8 text-center font-bold">
               Datos para la transferencia
             </h3>
             
             <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16">
-              {/* Caja de Información */}
               <div className="space-y-4 text-center">
                 <div>
                   <p className="text-[#7A7A7A] text-xs uppercase tracking-widest mb-1">Alias</p>
-                  <p className="text-xl font-bold text-[#1A1A1A]">PEDRO.NIL.CASAMIENTO</p>
+                  <p className="text-xl font-bold text-[#1A1A1A]">NIL.PEDRO.CASAMIENTO</p>
                 </div>
                 <div>
                   <p className="text-[#7A7A7A] text-xs uppercase tracking-widest mb-1">Titular</p>
@@ -131,6 +129,7 @@ const PaginaCasamiento = () => {
           </p>
         </section>
 
+        {/* Tarjeta 5: Regalo */}
         <section className="bg-white p-10 md:p-10 rounded-[2rem] shadow-sm border border-[#E8E4D9] text-center">
           <p className="text-[#a19f9f] mb-8 max-w-150 mx-auto text-2xl leading-relaxed italic">
             El mejor regalo que podemos recibir es que nos acompañes con tu presencia.
